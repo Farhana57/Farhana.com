@@ -3,7 +3,11 @@
 import { useState } from "react";
 import BookPageSection from "./BookPageSection";
 
-type ProjectCategory = "All" | "Client & Full-Stack" | "Portfolios";
+type ProjectCategory =
+  | "All"
+  | "Client & Full-Stack"
+  | "Business & Industrial"
+  | "Portfolios";
 
 interface ProjectCaseStudy {
   id: string;
@@ -93,25 +97,48 @@ const PROJECTS: ProjectCaseStudy[] = [
   },
   {
     id: "portfolio-nine",
-    category: "Portfolios",
-    tag: "PERSONAL PORTFOLIO • VERCEL",
-    title: "Farhana Portfolio (Next.js Edition)",
+    category: "Business & Industrial",
+    tag: "SAND & STONE SUPPLIER • VERCEL",
+    title: "Sandstone & Construction Materials Website",
     shortDesc:
-      "Modern personal developer portfolio showcasing projects, skills, and direct contact pathways.",
-    liveUrl: "https://farhana-portfolio-nine.vercel.app/",
-    image: "/portfolio-nine.png",
+      "Modern business website for a sand and stone supply company showcasing construction aggregates, product details, and direct inquiry pathways.",
+    liveUrl: "https://stand-stone.vercel.app/",
+    image: "/stand-stone.png",
     techStack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
     accentDotClass: "bg-sky-400",
     overview:
-      "A dedicated personal portfolio build focused on clean visual presentation, project highlights, and responsive navigation across devices.",
+      "A responsive commercial website built for a sand and stone supplier to present construction materials, bulk supply capabilities, and direct client contact options.",
     challenge:
-      "Structuring portfolio sections and project previews so recruiters and clients can scan work quickly without clutter.",
+      "Organizing multiple sand and stone product categories so contractors and buyers can quickly check material details and request quotes.",
     solution:
-      "Designed a structured Next.js layout with responsive spacing, clear typography, and fast edge delivery on Vercel.",
+      "Built a clean, fast-loading Next.js storefront with clear product sections, mobile-friendly navigation, and direct inquiry calls-to-action.",
     highlights: [
+      "Clean product showcase for sand, stone, and construction aggregates",
       "Responsive layout tailored for desktop and mobile viewing",
-      "Clean section hierarchy highlighting development work and contact links",
       "Deployed on Vercel with fast loading performance",
+    ],
+  },
+  {
+    id: "home-foods-store",
+    category: "Client & Full-Stack",
+    tag: "FOOD STORE • VERCEL",
+    title: "Home Foods Store",
+    shortDesc:
+      "Responsive food storefront built for browsing items, exploring offerings, and ordering online.",
+    liveUrl: "https://home-foods-store.vercel.app/",
+    image: "/home-foods-store.png",
+    techStack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
+    accentDotClass: "bg-orange-400",
+    overview:
+      "A modern food store web application designed to present food items clearly, keep browsing smooth across devices, and support easy customer ordering.",
+    challenge:
+      "Presenting food items and store sections cleanly with fast loading and responsive layout behavior on mobile and desktop screens.",
+    solution:
+      "Built a responsive Next.js and Tailwind CSS interface deployed on Vercel with clear visual cards and accessible navigation.",
+    highlights: [
+      "Clean menu and product card layout for food items",
+      "Responsive design across mobile, tablet, and desktop screens",
+      "Live deployment on Vercel with fast performance",
     ],
   },
   {
@@ -165,6 +192,7 @@ const PROJECTS: ProjectCaseStudy[] = [
 const CATEGORIES: ProjectCategory[] = [
   "All",
   "Client & Full-Stack",
+  "Business & Industrial",
   "Portfolios",
 ];
 
