@@ -27,6 +27,29 @@ interface ProjectCaseStudy {
 
 const PROJECTS: ProjectCaseStudy[] = [
   {
+    id: "cartify",
+    category: "Client & Full-Stack",
+    tag: "E-COMMERCE • VERCEL",
+    title: "Cartify",
+    shortDesc:
+      "Modern e-commerce web storefront featuring product browsing, shopping flow, and responsive UI.",
+    liveUrl: "https://cartify-github-7fqm.vercel.app/",
+    image: "/cartify.png",
+    techStack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
+    accentDotClass: "bg-violet-400",
+    overview:
+      "A responsive e-commerce web application built to showcase products cleanly, support smooth shopping navigation, and deliver a modern storefront experience.",
+    challenge:
+      "Presenting catalog items, interactive shopping states, and clean visual hierarchy across mobile and desktop screens without clutter.",
+    solution:
+      "Built modular Next.js and Tailwind CSS components with responsive grids, clear action buttons, and fast Vercel deployment.",
+    highlights: [
+      "Clean storefront UI with shop browsing and interactive shopping flow",
+      "Responsive layout across mobile, tablet, and desktop viewports",
+      "Deployed live on Vercel with fast loading speed",
+    ],
+  },
+  {
     id: "zaman-traders",
     category: "Client & Full-Stack",
     tag: "EXPORT & MERN SYSTEM",
