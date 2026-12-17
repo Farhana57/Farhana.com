@@ -4,6 +4,7 @@ import { useState, FormEvent } from "react";
 import BookPageSection from "./BookPageSection";
 import {
   AlertCircle,
+  AtSign,
   Check,
   CheckCircle2,
   Code2,
@@ -182,6 +183,7 @@ export default function ContactSection() {
   const whatsappUrl = "https://wa.me/8801759945057";
   const githubUrl = "https://github.com/Farhana57";
   const linkedinUrl = "https://linkedin.com/in/farhana-khatun-828691405";
+  const threadsUrl = "https://www.threads.com/@farhana.tania.5057";
   const web3FormsAccessKey = "cced1010-94d7-468e-beab-c78d1379fb3f";
 
   const handleCopyEmail = async () => {
@@ -365,6 +367,17 @@ export default function ContactSection() {
             >
               <MessageCircle className="h-4 w-4 text-green-600 dark:text-emerald-400" />
               <span>WhatsApp • {whatsappNumber}</span>
+            </a>
+
+            {/* Threads */}
+            <a
+              href={threadsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center justify-center gap-2.5 rounded-xl border border-stone-200 bg-stone-50/90 px-4 py-3 text-sm font-semibold text-[#18181B] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#0D9488] hover:bg-white dark:border-slate-700 dark:bg-[#08111E]/70 dark:text-slate-100 dark:hover:border-[#F59E0B] dark:hover:bg-[#08111E]"
+            >
+              <AtSign className="h-4 w-4 text-[#18181B] dark:text-[#FBBF24]" />
+              <span>Threads • @farhana.tania.5057</span>
             </a>
           </div>
         </div>
