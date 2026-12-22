@@ -81,7 +81,7 @@ export default function FloatingSocialRail() {
   return (
     <aside
       aria-label="Quick contact links"
-      className="fixed left-2 top-1/2 z-[9990] flex -translate-y-1/2 flex-col items-center gap-2 md:left-4 md:gap-2.5"
+      className="fixed right-2 top-1/2 z-30 flex -translate-y-1/2 flex-col items-center gap-2 md:left-4 md:right-auto md:gap-2.5"
     >
       <div className="flex flex-col items-center gap-2 rounded-full border border-stone-200/90 bg-white/85 px-1.5 py-2.5 shadow-[0_12px_30px_rgba(15,23,42,0.12)] backdrop-blur-md dark:border-slate-700/80 dark:bg-[#0B192C]/85 dark:shadow-[0_14px_34px_rgba(0,0,0,0.45)] md:gap-2.5 md:px-2 md:py-3">
         {SOCIAL_ITEMS.map((item) => {
@@ -98,7 +98,7 @@ export default function FloatingSocialRail() {
               className={`group relative flex h-8 w-8 items-center justify-center rounded-full border border-stone-200/80 bg-white text-slate-700 shadow-xs transition-all duration-200 hover:scale-110 dark:border-slate-700/80 dark:bg-slate-900/90 dark:text-slate-200 md:h-10 md:w-10 ${item.hoverClass}`}
             >
               {item.icon}
-              <span className="pointer-events-none absolute left-11 hidden whitespace-nowrap rounded-md border border-slate-700/60 bg-slate-900 px-2.5 py-1 font-mono text-[10px] font-medium text-white opacity-0 shadow-md transition-opacity duration-150 group-hover:opacity-100 md:left-12 md:block">
+              <span className="pointer-events-none absolute right-11 hidden whitespace-nowrap rounded-md border border-slate-700/60 bg-slate-900 px-2.5 py-1 font-mono text-[10px] font-medium text-white opacity-0 shadow-md transition-opacity duration-150 group-hover:opacity-100 md:left-12 md:right-auto md:block">
                 {item.name}
               </span>
             </a>
